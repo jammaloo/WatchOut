@@ -1,0 +1,6 @@
+APPLICATION_EXTENSION_API_ONLY = YES
+INFOPLIST_FILE = Shuffle/Info.plist
+INFOPLIST_KEY_CFBundleDisplayName = WatchOut Shuffle
+LD_RUNPATH_SEARCH_PATHS = $(inherited) @executable_path/Frameworks @executable_path/../../Frameworks
+PRODUCT_BUNDLE_IDENTIFIER = $(WATCHOUT_BUNDLE_ID).Shuffle
+SKIP_INSTALL = YES

@@ -1,0 +1,322 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AF0000000000000000000001 /* WatchOutApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF0000000000000000000011 /* WatchOutApp.swift */; };
+		AF0000000000000000000002 /* CounterPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF0000000000000000000012 /* CounterPage.swift */; };
+		AF0000000000000000000003 /* CounterStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF0000000000000000000013 /* CounterStore.swift */; };
+		AF0000000000000000000004 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AF0000000000000000000014 /* Assets.xcassets */; };
+		AF0000000000000000000005 /* CounterSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF0000000000000000000017 /* CounterSnapshot.swift */; };
+		AF0000000000000000000006 /* CounterSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF0000000000000000000017 /* CounterSnapshot.swift */; };
+		AF0000000000000000000007 /* ShuffleTimeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF000000000000000000001B /* ShuffleTimeline.swift */; };
+		AF0000000000000000000008 /* ShuffleWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF000000000000000000001C /* ShuffleWidget.swift */; };
+		AF0000000000000000000009 /* Shuffle.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = AF000000000000000000001F /* Shuffle.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		AF000000000000000000000A /* CounterIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF0000000000000000000010 /* CounterIcon.swift */; };
+		AF000000000000000000000B /* CounterIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF0000000000000000000010 /* CounterIcon.swift */; };
+		AF000000000000000000000C /* CounterRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF0000000000000000000060 /* CounterRepository.swift */; };
+		AF000000000000000000000D /* CounterRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF0000000000000000000060 /* CounterRepository.swift */; };
+		AF000000000000000000000E /* IncrementCounterIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF0000000000000000000061 /* IncrementCounterIntent.swift */; };
+		AF000000000000000000000F /* IncrementCounterIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF0000000000000000000061 /* IncrementCounterIntent.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AF0000000000000000000043 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AF0000000000000000000050 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AF0000000000000000000041;
+			remoteInfo = Shuffle;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		AF0000000000000000000023 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (AF0000000000000000000009 /* Shuffle.appex in Embed App Extensions */);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		AF0000000000000000000010 /* CounterIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CounterIcon.swift; sourceTree = "<group>"; };
+		AF0000000000000000000011 /* WatchOutApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchOutApp.swift; sourceTree = "<group>"; };
+		AF0000000000000000000012 /* CounterPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CounterPage.swift; sourceTree = "<group>"; };
+		AF0000000000000000000013 /* CounterStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CounterStore.swift; sourceTree = "<group>"; };
+		AF0000000000000000000014 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AF0000000000000000000015 /* WatchOut.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WatchOut.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF0000000000000000000016 /* WatchOut.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = WatchOut.xcconfig; sourceTree = "<group>"; };
+		AF0000000000000000000017 /* CounterSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CounterSnapshot.swift; sourceTree = "<group>"; };
+		AF0000000000000000000018 /* WatchOS.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = WatchOS.xcconfig; sourceTree = "<group>"; };
+		AF0000000000000000000019 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AF000000000000000000001A /* WatchOut.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = WatchOut.entitlements; sourceTree = "<group>"; };
+		AF000000000000000000001B /* ShuffleTimeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShuffleTimeline.swift; sourceTree = "<group>"; };
+		AF000000000000000000001C /* ShuffleWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShuffleWidget.swift; sourceTree = "<group>"; };
+		AF000000000000000000001D /* Shuffle.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Shuffle.xcconfig; sourceTree = "<group>"; };
+		AF000000000000000000001E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AF000000000000000000001F /* Shuffle.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = Shuffle.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF0000000000000000000060 /* CounterRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CounterRepository.swift; sourceTree = "<group>"; };
+		AF0000000000000000000061 /* IncrementCounterIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IncrementCounterIntent.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AF0000000000000000000021 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AF0000000000000000000030 = {
+			isa = PBXGroup;
+			children = (
+				AF0000000000000000000031 /* WatchOut */,
+				AF0000000000000000000033 /* Shuffle */,
+				AF0000000000000000000032 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AF0000000000000000000031 /* WatchOut */ = {
+			isa = PBXGroup;
+			children = (
+				AF0000000000000000000011 /* WatchOutApp.swift */,
+				AF0000000000000000000012 /* CounterPage.swift */,
+				AF0000000000000000000013 /* CounterStore.swift */,
+				AF0000000000000000000014 /* Assets.xcassets */,
+				AF0000000000000000000016 /* WatchOut.xcconfig */,
+				AF0000000000000000000017 /* CounterSnapshot.swift */,
+				AF0000000000000000000060 /* CounterRepository.swift */,
+				AF0000000000000000000061 /* IncrementCounterIntent.swift */,
+				AF0000000000000000000010 /* CounterIcon.swift */,
+				AF0000000000000000000018 /* WatchOS.xcconfig */,
+				AF0000000000000000000019 /* Info.plist */,
+				AF000000000000000000001A /* WatchOut.entitlements */,
+			);
+			path = WatchOut;
+			sourceTree = "<group>";
+		};
+		AF0000000000000000000032 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AF0000000000000000000015 /* WatchOut.app */,
+				AF000000000000000000001F /* Shuffle.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AF0000000000000000000033 /* Shuffle */ = {
+			isa = PBXGroup;
+			children = (
+				AF000000000000000000001B /* ShuffleTimeline.swift */,
+				AF000000000000000000001C /* ShuffleWidget.swift */,
+				AF000000000000000000001D /* Shuffle.xcconfig */,
+				AF000000000000000000001E /* Info.plist */,
+			);
+			path = Shuffle;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AF0000000000000000000040 /* WatchOut */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF0000000000000000000081 /* Build configuration list for PBXNativeTarget "WatchOut" */;
+			buildPhases = (
+				AF0000000000000000000020 /* Sources */,
+				AF0000000000000000000021 /* Frameworks */,
+				AF0000000000000000000022 /* Resources */,
+				AF0000000000000000000023 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AF0000000000000000000042 /* PBXTargetDependency */,
+			);
+			name = WatchOut;
+			productName = WatchOut;
+			productReference = AF0000000000000000000015 /* WatchOut.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AF0000000000000000000041 /* Shuffle */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF0000000000000000000082 /* Build configuration list for PBXNativeTarget "Shuffle" */;
+			buildPhases = (AF0000000000000000000024 /* Sources */);
+			buildRules = ();
+			dependencies = ();
+			name = Shuffle;
+			productName = Shuffle;
+			productReference = AF000000000000000000001F /* Shuffle.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AF0000000000000000000050 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					AF0000000000000000000040 = {
+						SystemCapabilities = {com.apple.ApplicationGroups.iOS = {enabled = 1; }; };
+					};
+					AF0000000000000000000041 = {
+						SystemCapabilities = {com.apple.ApplicationGroups.iOS = {enabled = 1; }; };
+					};
+				};
+			};
+			buildConfigurationList = AF0000000000000000000080 /* Build configuration list for PBXProject "WatchOut" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AF0000000000000000000030;
+			productRefGroup = AF0000000000000000000032 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AF0000000000000000000040 /* WatchOut */,
+				AF0000000000000000000041 /* Shuffle */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AF0000000000000000000022 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF0000000000000000000004 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AF0000000000000000000020 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF0000000000000000000001 /* WatchOutApp.swift in Sources */,
+				AF0000000000000000000002 /* CounterPage.swift in Sources */,
+				AF0000000000000000000003 /* CounterStore.swift in Sources */,
+				AF0000000000000000000005 /* CounterSnapshot.swift in Sources */,
+				AF000000000000000000000A /* CounterIcon.swift in Sources */,
+				AF000000000000000000000C /* CounterRepository.swift in Sources */,
+				AF000000000000000000000E /* IncrementCounterIntent.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF0000000000000000000024 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF0000000000000000000006 /* CounterSnapshot.swift in Sources */,
+				AF000000000000000000000B /* CounterIcon.swift in Sources */,
+				AF000000000000000000000D /* CounterRepository.swift in Sources */,
+				AF000000000000000000000F /* IncrementCounterIntent.swift in Sources */,
+				AF0000000000000000000007 /* ShuffleTimeline.swift in Sources */,
+				AF0000000000000000000008 /* ShuffleWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AF0000000000000000000042 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AF0000000000000000000041 /* Shuffle */;
+			targetProxy = AF0000000000000000000043 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AF0000000000000000000070 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AF0000000000000000000018 /* WatchOS.xcconfig */;
+			buildSettings = {
+				DEVELOPMENT_TEAM = KABQPT456T;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AF0000000000000000000071 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AF0000000000000000000018 /* WatchOS.xcconfig */;
+			buildSettings = {
+				DEVELOPMENT_TEAM = KABQPT456T;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		AF0000000000000000000072 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AF0000000000000000000016 /* WatchOut.xcconfig */;
+			buildSettings = {};
+			name = Debug;
+		};
+		AF0000000000000000000073 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AF0000000000000000000016 /* WatchOut.xcconfig */;
+			buildSettings = {};
+			name = Release;
+		};
+		AF0000000000000000000074 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AF000000000000000000001D /* Shuffle.xcconfig */;
+			buildSettings = {};
+			name = Debug;
+		};
+		AF0000000000000000000075 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AF000000000000000000001D /* Shuffle.xcconfig */;
+			buildSettings = {};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AF0000000000000000000080 /* Build configuration list for PBXProject "WatchOut" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF0000000000000000000070 /* Debug */,
+				AF0000000000000000000071 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AF0000000000000000000081 /* Build configuration list for PBXNativeTarget "WatchOut" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF0000000000000000000072 /* Debug */,
+				AF0000000000000000000073 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AF0000000000000000000082 /* Build configuration list for PBXNativeTarget "Shuffle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF0000000000000000000074 /* Debug */,
+				AF0000000000000000000075 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AF0000000000000000000050 /* Project object */;
+}
